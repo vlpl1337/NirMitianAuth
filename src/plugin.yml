@@ -1,0 +1,8 @@
+name: NirMitianAuth
+version: 1.0.0
+author: DarkPhantom1337
+description: NirMitianAuth
+main: ua.darkphantom1337.NirMitianAuth.NirMitianAuth
+commands:
+  login:
+  register:
